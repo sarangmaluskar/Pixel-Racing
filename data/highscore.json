@@ -1,0 +1,33 @@
+{
+    "high_score": 6445,
+    "best_distance": 1600,
+    "coins": 41,
+    "selected_car": "street_blazer",
+    "unlocked_cars": [
+        "street_blazer"
+    ],
+    "highest_level_unlocked": 2,
+    "difficulty": "Normal",
+    "sound_enabled": true,
+    "music_enabled": true,
+    "leaderboard": [
+        {
+            "score": 6445,
+            "level": 1,
+            "car": "Street Blazer",
+            "difficulty": "Normal"
+        },
+        {
+            "score": 5181,
+            "level": 1,
+            "car": "Street Blazer",
+            "difficulty": "Normal"
+        },
+        {
+            "score": 1817,
+            "level": 1,
+            "car": "Street Blazer",
+            "difficulty": "Normal"
+        }
+    ]
+}
